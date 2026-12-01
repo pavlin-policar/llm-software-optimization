@@ -103,3 +103,5 @@ python benchmark-scripts/run_ssgsea.py run --data ssgsea/data/tcga-brca.star_tpm
 python benchmark-scripts/run_ssgsea.py run --data ssgsea/data/tcga-brca.star_tpm.tsv --genesets ssgsea/data/c5.go.bp.v2026.1.Hs.json --implementations naive ai-optimized --gene-sets 10,25,50
 python benchmark-scripts/run_ssgsea.py plot
 ```
+
+ssGSEA is the method of Barbie et al., *Nature* 462, 108–112 (2009). `gsva.py` reimplements the random-walk closed form from GSVA (Hänzelmann, Castelo and Guinney, *BMC Bioinformatics* 14, 7 (2013)), which is distributed under Artistic-2.0. The code in `ssgsea/` is MIT licensed; see `ssgsea/LICENSE`.
