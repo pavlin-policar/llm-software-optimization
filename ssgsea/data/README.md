@@ -24,3 +24,7 @@ Expression is the GDC TCGA Breast Cancer (BRCA) STAR TPM matrix from the [UCSC X
 The cohort is [The Cancer Genome Atlas](https://www.cancer.gov/ccg/research/genome-sequencing/tcga) breast cancer data. Quantification follows the [GDC mRNA analysis pipeline](https://docs.gdc.cancer.gov/Data/Bioinformatics_Pipelines/Expression_mRNA_Pipeline/).
 
 Gene sets are the human [MSigDB](https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp) C5 GO Biological Process collection, release 2026.1.Hs (`c5.go.bp.v2026.1.Hs.json`). Downloading that JSON from the GSEA site requires a free account. If the download is redirected to the login page, the script uses the public Broad Institute copy of the same file and says so.
+
+## Data licensing
+
+Neither data set is redistributed in this repository; the script downloads them from their sources. MSigDB gene sets (v2022.1 and later, apart from the KEGG and BioCarta collections) are distributed under [CC BY 4.0](https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp); cite MSigDB (Liberzon et al. 2011, 2015) and the Gene Ontology when using them. TCGA expression data are open-access data from the NCI Genomic Data Commons, obtained via UCSC Xena (Goldman et al. 2020), and are subject to the [GDC data use policies](https://gdc.cancer.gov/access-data/data-access-processes-and-tools).

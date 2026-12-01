@@ -11,6 +11,11 @@ Bioconductor GSVA truncates those average ranks to integers (``type(R) <- "integ
 before weighting. This port leaves them fractional, so raw scores match ``naive.py``.
 
 The benchmark calls ``score`` with ``normalize=False``.
+
+This module reimplements the ``.fastRndWalk`` closed form from the Bioconductor
+GSVA package (Artistic-2.0; Hänzelmann, Castelo and Guinney,
+https://github.com/rcastelo/GSVA). It is not the GSVA package. It differs from
+GSVA in keeping fractional ranks and a stable tie order, as described above.
 """
 
 from __future__ import annotations
